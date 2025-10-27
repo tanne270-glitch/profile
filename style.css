@@ -47,7 +47,7 @@ a:hover {
 .card-white {
   background: #fff;                                /* พื้นหลังขาว */
   padding: 30px;                                   /* ระยะห่างด้านใน */
-  border-radius: 8px;                              /* มุมโค้งสุภาพ */
+  border-radius: 8px;                              /* มุมโค้ง*/
   border: 1px solid lightgrey;                     /* ขอบบาง */
   box-shadow: 0 10px 30px rgba(0,0,0,0.08);        /* เงานุ่ม */
   margin: 30px auto;                               /* ระยะห่างด้านนอก */
